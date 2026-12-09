@@ -31,7 +31,7 @@ a:focus-visible, button:focus-visible, input:focus-visible { outline: 2px solid 
 .skip { position: absolute; transform: translateY(-100%); background: var(--ink); color: var(--panel); padding: 8px; z-index: 1; }
 .skip:focus { transform: none; }
 .launch-bar {
-  background: linear-gradient(90deg, #003b9c 0%, #0066eb 50%, #00b8c4 100%);
+  background: linear-gradient(90deg, #003b9c 0%, #0066eb 52%, #00b8c4 100%);
   color: #ffffff;
   font-size: .92rem;
   font-weight: 600;
@@ -61,7 +61,7 @@ a:focus-visible, button:focus-visible, input:focus-visible { outline: 2px solid 
 .top, .wordmark, nav, .bottom { display: flex; align-items: center; gap: 20px; }
 .top { min-height: 84px; justify-content: space-between; }
 .wordmark { gap: 11px; color: var(--ink); font-size: 19px; font-weight: 760; text-decoration: none; letter-spacing: -.02em; }
-.wordmark img { border-radius: 9px; box-shadow: 0 4px 10px rgba(0, 92, 230, 0.18); }
+.wordmark img { display: block; }
 nav { flex-wrap: wrap; }
 nav a { color: var(--muted); text-decoration: none; font-weight: 580; padding: 7px 13px; border-radius: 999px; transition: background 0.18s ease, color 0.18s ease; }
 nav a:hover { color: var(--blue); background: rgba(0, 92, 230, 0.09); }
@@ -189,7 +189,7 @@ input:not([type=checkbox]) {
 }
 .terms { display: block; margin: 12px 0; font-size: .9rem; }
 .bottom { padding: 26px 0 38px; border-top: 1px solid var(--line); color: var(--muted); font-size: .88rem; }
-.bottom img { border-radius: 8px; }
+.bottom img { display: block; width: 150px; height: auto; flex: none; }
 .bottom nav { margin-left: auto; }
 .bottom p { margin: 0; }
 .bottom nav a { padding: 4px 6px; font-weight: 500; }
@@ -234,7 +234,7 @@ input:not([type=checkbox]) {
   background: var(--panel);
   box-shadow: 0 12px 32px rgba(15, 31, 61, 0.08);
 }
-.video-wrap video { display: block; width: 100%; height: auto; max-height: 620px; background: #0b1628; }
+.video-wrap video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; max-height: 620px; background: #0b1628; }
 .media-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
 .shot {
   margin: 0;
