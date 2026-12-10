@@ -66,6 +66,7 @@ nav { flex-wrap: wrap; }
 nav a { color: var(--muted); text-decoration: none; font-weight: 580; padding: 7px 13px; border-radius: 999px; transition: background 0.18s ease, color 0.18s ease; }
 nav a:hover { color: var(--blue); background: rgba(0, 92, 230, 0.09); }
 .hero {
+  container-type: inline-size;
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(160px, 30%);
   align-items: center;
@@ -81,7 +82,11 @@ nav a:hover { color: var(--blue); background: rgba(0, 92, 230, 0.09); }
     linear-gradient(135deg, #003b9c 0%, #0066eb 52%, #1994ff 100%);
   box-shadow: 0 24px 54px rgba(0, 74, 196, 0.22);
 }
+.hero-heading { grid-column: 1 / -1; }
+.hero-studio-mark { display: block; width: clamp(180px, 30cqi, 300px); max-width: 100%; height: auto; margin-bottom: 14px; }
 .hero h1 { font-size: clamp(2.35rem, 6vw, 4.4rem); line-height: 1.04; letter-spacing: -.045em; margin: 0; color: #ffffff; }
+html:lang(cs) .hero h1 { font-size: clamp(1rem, 7cqi, 4.4rem); }
+.hero-copy > :first-child { margin-top: 0; }
 .hero p { max-width: 39em; }
 .hero p:not(.actions) { color: rgba(255, 255, 255, 0.92); }
 .hero-image { max-width: 100%; height: auto; filter: drop-shadow(0 20px 32px rgba(0, 22, 68, 0.34)); }
@@ -254,8 +259,8 @@ input:not([type=checkbox]) {
 .shot img { display: block; width: 100%; height: auto; }
 @media (max-width: 690px) {
   .layout { width: calc(100% - 28px); }
-  .hero { display: block; padding: 34px 22px; }
-  .hero-image { width: min(190px, 68%); display: block; height: auto; margin: 10px auto 0; }
+  .hero { grid-template-columns: minmax(0, 1fr); gap: 18px; padding: 34px 22px; }
+  .hero-image { width: min(190px, 68%); display: block; height: auto; margin-inline: auto; }
   .features, .price-grid, .media-grid { grid-template-columns: 1fr; }
   .top, .bottom { flex-wrap: wrap; padding-block: 12px; }
   .top { gap: 9px; }
