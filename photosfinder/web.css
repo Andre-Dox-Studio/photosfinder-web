@@ -326,7 +326,7 @@ input:not([type=checkbox]) {
     top: 100%;
     width: min(16rem, 100%);
     min-width: 0;
-    max-height: min(24rem, 55vh);
+    max-height: min(18rem, 36vh);
     overflow: auto;
     overscroll-behavior: contain;
   }
