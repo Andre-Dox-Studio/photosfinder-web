@@ -31,7 +31,7 @@
   <div class="launch-bar" role="status"><div class="layout launch-inner"><span class="launch-badge">新推出</span><a href="/zh-Hans/photosfinder#licence">PhotosFinder v1.0 for macOS 现已推出，可免费试用 14 天！</a></div></div>
   <header class="top layout product-top"><a class="wordmark" href="/zh-Hans/photosfinder"><img src="/photosfinder/photosfinder.png" width="36" height="36" alt="">PhotosFinder</a>
     <nav aria-label="主要导览"><a href="/zh-Hans/photosfinder#licence">授权方案</a><a href="/zh-Hans/photosfinder/support">支持</a>
-    <a href="https://shop.photosfinder.eu/en/photosfinder/account">我的账户</a>
+    <a href="https://shop.photosfinder.eu/en/photosfinder/account?currency=CZK">我的账户</a>
     <details class="language"><summary aria-label="语言">简体中文</summary>
       <ul><li><a href="/photosfinder" lang="cs" hreflang="cs">Čeština</a></li><li><a href="/en/photosfinder" lang="en" hreflang="en">English</a></li><li><a href="/de/photosfinder" lang="de" hreflang="de">Deutsch</a></li><li><a href="/fr/photosfinder" lang="fr" hreflang="fr">Français</a></li><li><a href="/es/photosfinder" lang="es" hreflang="es">Español</a></li><li><a href="/pl/photosfinder" lang="pl" hreflang="pl">Polski</a></li><li><a href="/pt-BR/photosfinder" lang="pt-BR" hreflang="pt-BR">Português (Brasil)</a></li><li><a href="/ja/photosfinder" lang="ja" hreflang="ja">日本語</a></li><li><a href="/zh-Hans/photosfinder" lang="zh-Hans" hreflang="zh-Hans" aria-current="true">简体中文</a></li><li><a href="/zh-Hant/photosfinder" lang="zh-Hant" hreflang="zh-Hant">繁體中文</a></li></ul>
     </details></nav>
@@ -73,27 +73,27 @@
       <a class="button" href="https://shop.photosfinder.eu/stahnout/PhotosFinder.zip">下载 Mac 版</a>
     </section>
     <section class="pricing" id="licence"><h2>授权方案</h2><p class="caption">选择授权方案前，商店会要求你使用电子邮箱登入。结帐页面目前提供英文介面。</p>
-      <p class="caption">网站付款以捷克克朗（CZK）结算。换算后的价格仅供参考。Mac App Store 的付款币种取决于 Apple 账户的国家或地区。</p>
-      <div class="currency-picker" data-currency-picker data-default="CNY" hidden><label for="price-currency">显示币种</label><select id="price-currency"><option value="CZK">CZK</option><option value="EUR">EUR</option><option value="USD">USD</option><option value="GBP">GBP</option><option value="PLN">PLN</option><option value="BRL">BRL</option><option value="JPY">JPY</option><option value="CNY">CNY</option><option value="HKD">HKD</option></select><p class="caption" role="status"><span data-rate-date hidden>欧洲央行参考汇率日期： <time></time></span><span data-rate-error hidden>暂时无法换算币种。</span></p></div>
+      <p class="caption">在网站上，你将使用在此选择的币种付款：CZK、EUR 或 USD。Mac App Store 的币种取决于 Apple 账户所在的国家或地区。</p>
+      <div class="currency-picker" data-currency-picker hidden><label for="price-currency">付款币种</label><select id="price-currency"><option value="CZK">CZK</option><option value="EUR">EUR</option><option value="USD">USD</option></select></div>
       <div class="price-grid">
-      <section class="box ">
-        <h3>月缴</h3><div class="price">129 捷克克朗</div><p class="price-estimate" data-price-czk="129" hidden></p><p>每月</p>
+      <section class="box " data-plan="monthly">
+        <h3>月缴</h3><div class="price">129 捷克克朗</div><p>每月</p>
         <p class="note">自动续费</p>
-        <a class="button" href="https://shop.photosfinder.eu/en/photosfinder/account">购买授权</a>
-      </section><section class="box yearly">
-        <h3>年缴</h3><div class="price">790 捷克克朗</div><p class="price-estimate" data-price-czk="790" hidden></p><p>每年</p>
-        <p class="note">比按月缴付 12 个月省 49%</p>
-        <a class="button" href="https://shop.photosfinder.eu/en/photosfinder/account">购买授权</a>
-      </section><section class="box ">
-        <h3>终身授权</h3><div class="price">2,290 捷克克朗</div><p class="price-estimate" data-price-czk="2290" hidden></p><p>一次付款</p>
+        <a class="button" href="https://shop.photosfinder.eu/en/photosfinder/account?currency=CZK">购买授权</a>
+      </section><section class="box yearly" data-plan="yearly">
+        <h3>年缴</h3><div class="price">790 捷克克朗</div><p>每年</p>
+        <p class="note" data-savings="比按月支付12次节省{savings}%">比按月支付12次节省49%</p>
+        <a class="button" href="https://shop.photosfinder.eu/en/photosfinder/account?currency=CZK">购买授权</a>
+      </section><section class="box " data-plan="lifetime">
+        <h3>终身授权</h3><div class="price">2,290 捷克克朗</div><p>一次付款</p>
         <p class="note">使用已购买的功能</p>
-        <a class="button" href="https://shop.photosfinder.eu/en/photosfinder/account">购买授权</a>
+        <a class="button" href="https://shop.photosfinder.eu/en/photosfinder/account?currency=CZK">购买授权</a>
       </section></div><p class="caption">符合资格的新客户可免费试用订阅 14 天。首次扣款日期以结帐页面为准。所有授权均包含 Finder 整合、筛选、星级、收藏、Finder Manager、原始文件导出及后续功能更新。</p>
     </section></main>
   <footer class="layout bottom"><img class="studio-mark-footer" src="/photosfinder/keyone-wordmark.webp" width="150" height="50" alt="KeyONE.STUDIO · DOX">
     <div><p>© 2026 KeyONE Studio</p><p>Petr Petřík · IČO 67771734<br>Ondříčkova 2395/26, Vinohrady, 130 00 Praha 3</p></div>
     <nav aria-label="法律资讯"><a href="/zh-Hans/photosfinder/privacy">隐私政策</a><a href="/zh-Hans/photosfinder/terms">购买与授权条款</a></nav>
   </footer>
-<script src="/photosfinder/prices.js" defer></script>
+<script type="module" src="/photosfinder/prices.js?v=20261210"></script>
 </body>
 </html>
