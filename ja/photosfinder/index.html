@@ -6,7 +6,7 @@
   <meta name="description" content="MacのFinderで「写真」アプリのアルバムを閲覧し、写真や動画を絞り込んでオリジナルを書き出せます。">
   <title>PhotosFinder · KeyONE Studio</title>
   <link rel="icon" href="/photosfinder/photosfinder.png">
-  <link rel="stylesheet" href="/photosfinder/web.css?v=6">
+  <link rel="stylesheet" href="/photosfinder/web.css?v=7">
   <link rel="canonical" href="https://photosfinder.eu/ja/photosfinder">
   <meta property="og:type" content="website">
   <meta property="og:title" content="PhotosFinder · KeyONE Studio">
@@ -72,17 +72,20 @@
       <div><h2 id="installation-title">Macにインストール</h2><p>ZIPファイルを展開し、PhotosFinderを「アプリケーション」フォルダに移動して起動します。アプリでFinderへの接続を選び、「写真」へのアクセスを許可してください。</p></div>
       <a class="button" href="https://shop.photosfinder.eu/stahnout/PhotosFinder.zip">Macにダウンロード</a>
     </section>
-    <section class="pricing" id="licence"><h2>ライセンス</h2><p class="caption">ライセンスを選ぶには、ストアでメールアドレスを使ってサインインしてください。</p><div class="price-grid">
+    <section class="pricing" id="licence"><h2>ライセンス</h2><p class="caption">ライセンスを選ぶには、ストアでメールアドレスを使ってサインインしてください。</p>
+      <p class="caption">ウェブでの支払いはチェココルナ（CZK）で請求されます。換算額は目安です。Mac App Storeの通貨はApple Accountの国または地域によって決まります。</p>
+      <div class="currency-picker" data-currency-picker data-default="JPY" hidden><label for="price-currency">表示通貨</label><select id="price-currency"><option value="CZK">CZK</option><option value="EUR">EUR</option><option value="USD">USD</option><option value="GBP">GBP</option><option value="PLN">PLN</option><option value="BRL">BRL</option><option value="JPY">JPY</option><option value="CNY">CNY</option><option value="HKD">HKD</option></select><p class="caption" role="status"><span data-rate-date hidden>ECB基準レートの日付： <time></time></span><span data-rate-error hidden>現在、通貨換算をご利用いただけません。</span></p></div>
+      <div class="price-grid">
       <section class="box ">
-        <h3>月額</h3><div class="price">CZK 129</div><p>毎月</p>
+        <h3>月額</h3><div class="price">CZK 129</div><p class="price-estimate" data-price-czk="129" hidden></p><p>毎月</p>
         <p class="note">自動更新</p>
         <a class="button" href="https://shop.photosfinder.eu/ja/photosfinder/account">ライセンスを購入</a>
       </section><section class="box yearly">
-        <h3>年額</h3><div class="price">CZK 790</div><p>毎年</p>
+        <h3>年額</h3><div class="price">CZK 790</div><p class="price-estimate" data-price-czk="790" hidden></p><p>毎年</p>
         <p class="note">月額12回分より49％お得</p>
         <a class="button" href="https://shop.photosfinder.eu/ja/photosfinder/account">ライセンスを購入</a>
       </section><section class="box ">
-        <h3>永続ライセンス</h3><div class="price">CZK 1,490</div><p>買い切り</p>
+        <h3>永続ライセンス</h3><div class="price">CZK 1,490</div><p class="price-estimate" data-price-czk="1490" hidden></p><p>買い切り</p>
         <p class="note">購入した機能を継続利用</p>
         <a class="button" href="https://shop.photosfinder.eu/ja/photosfinder/account">ライセンスを購入</a>
       </section></div><p class="caption">対象となる新規のお客様はサブスクリプションを14日間お試しいただけます。初回請求日は決済画面で確認できます。すべてのライセンスにFinder連携、絞り込み、星評価・お気に入り、Finder Manager、オリジナル書き出し、今後の継続的なアップデートが含まれます。</p>
@@ -91,5 +94,6 @@
     <div><p>© 2026 KeyONE Studio</p><p>Petr Petřík · IČO 67771734<br>Ondříčkova 2395/26, Vinohrady, 130 00 Praha 3</p></div>
     <nav aria-label="法的情報"><a href="/ja/photosfinder/privacy">プライバシー</a><a href="/ja/photosfinder/terms">購入・ライセンス規約</a></nav>
   </footer>
+<script src="/photosfinder/prices.js" defer></script>
 </body>
 </html>

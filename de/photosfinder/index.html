@@ -6,7 +6,7 @@
   <meta name="description" content="Alben aus Apple Fotos im Finder durchsuchen, nach Medien filtern und Originale am Mac exportieren.">
   <title>PhotosFinder · KeyONE Studio</title>
   <link rel="icon" href="/photosfinder/photosfinder.png">
-  <link rel="stylesheet" href="/photosfinder/web.css?v=6">
+  <link rel="stylesheet" href="/photosfinder/web.css?v=7">
   <link rel="canonical" href="https://photosfinder.eu/de/photosfinder">
   <meta property="og:type" content="website">
   <meta property="og:title" content="PhotosFinder · KeyONE Studio">
@@ -72,17 +72,20 @@
       <div><h2 id="installation-title">Auf dem Mac installieren</h2><p>Entpacke die ZIP-Datei, verschiebe PhotosFinder in den Ordner Programme und öffne die App. Klicke auf Mit Finder verbinden und erlaube den Zugriff auf Fotos.</p></div>
       <a class="button" href="https://shop.photosfinder.eu/stahnout/PhotosFinder.zip">Für Mac herunterladen</a>
     </section>
-    <section class="pricing" id="licence"><h2>Lizenzen</h2><p class="caption">Melde dich im Shop per E-Mail an, um eine Lizenz auszuwählen.</p><div class="price-grid">
+    <section class="pricing" id="licence"><h2>Lizenzen</h2><p class="caption">Melde dich im Shop per E-Mail an, um eine Lizenz auszuwählen.</p>
+      <p class="caption">Webzahlungen werden in tschechischen Kronen (CZK) abgerechnet. Umgerechnete Preise dienen zur Orientierung. Im Mac App Store bestimmt das Land oder die Region deines Apple Accounts die Währung.</p>
+      <div class="currency-picker" data-currency-picker data-default="EUR" hidden><label for="price-currency">Anzeigewährung</label><select id="price-currency"><option value="CZK">CZK</option><option value="EUR">EUR</option><option value="USD">USD</option><option value="GBP">GBP</option><option value="PLN">PLN</option><option value="BRL">BRL</option><option value="JPY">JPY</option><option value="CNY">CNY</option><option value="HKD">HKD</option></select><p class="caption" role="status"><span data-rate-date hidden>EZB-Referenzkurs vom <time></time></span><span data-rate-error hidden>Die Währungsumrechnung ist derzeit nicht verfügbar.</span></p></div>
+      <div class="price-grid">
       <section class="box ">
-        <h3>Monatlich</h3><div class="price">129 CZK</div><p>pro Monat</p>
+        <h3>Monatlich</h3><div class="price">129 CZK</div><p class="price-estimate" data-price-czk="129" hidden></p><p>pro Monat</p>
         <p class="note">Verlängert sich automatisch</p>
         <a class="button" href="https://shop.photosfinder.eu/de/photosfinder/account">Lizenz kaufen</a>
       </section><section class="box yearly">
-        <h3>Jährlich</h3><div class="price">790 CZK</div><p>pro Jahr</p>
+        <h3>Jährlich</h3><div class="price">790 CZK</div><p class="price-estimate" data-price-czk="790" hidden></p><p>pro Jahr</p>
         <p class="note">49 % günstiger als 12 Monatszahlungen</p>
         <a class="button" href="https://shop.photosfinder.eu/de/photosfinder/account">Lizenz kaufen</a>
       </section><section class="box ">
-        <h3>Dauerlizenz</h3><div class="price">1.490 CZK</div><p>einmalig</p>
+        <h3>Dauerlizenz</h3><div class="price">1.490 CZK</div><p class="price-estimate" data-price-czk="1490" hidden></p><p>einmalig</p>
         <p class="note">Zugriff auf erworbene Funktionen</p>
         <a class="button" href="https://shop.photosfinder.eu/de/photosfinder/account">Lizenz kaufen</a>
       </section></div><p class="caption">Berechtigte Neukunden können ein Abo 14 Tage testen. Der erste Zahlungstermin wird beim Bezahlen angezeigt. Alle Lizenzen umfassen Finder-Integration, Filter, Bewertungen, Favoriten, Finder Manager, Originalexport sowie laufende Updates mit weiteren Verbesserungen.</p>
@@ -91,5 +94,6 @@
     <div><p>© 2026 KeyONE Studio</p><p>Petr Petřík · IČO 67771734<br>Ondříčkova 2395/26, Vinohrady, 130 00 Praha 3</p></div>
     <nav aria-label="Rechtliche Hinweise"><a href="/de/photosfinder/privacy">Datenschutz</a><a href="/de/photosfinder/terms">Kauf- und Lizenzbedingungen</a></nav>
   </footer>
+<script src="/photosfinder/prices.js" defer></script>
 </body>
 </html>

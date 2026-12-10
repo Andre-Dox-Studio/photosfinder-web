@@ -6,7 +6,7 @@
   <meta name="description" content="Explore álbuns do app Fotos no Finder, filtre a fototeca e exporte originais no Mac.">
   <title>PhotosFinder · KeyONE Studio</title>
   <link rel="icon" href="/photosfinder/photosfinder.png">
-  <link rel="stylesheet" href="/photosfinder/web.css?v=6">
+  <link rel="stylesheet" href="/photosfinder/web.css?v=7">
   <link rel="canonical" href="https://photosfinder.eu/pt-BR/photosfinder">
   <meta property="og:type" content="website">
   <meta property="og:title" content="PhotosFinder · KeyONE Studio">
@@ -72,17 +72,20 @@
       <div><h2 id="installation-title">Instalar no Mac</h2><p>Descompacte o ZIP, mova o PhotosFinder para Aplicativos e abra o app. Clique em Conectar ao Finder e permita o acesso ao Fotos.</p></div>
       <a class="button" href="https://shop.photosfinder.eu/stahnout/PhotosFinder.zip">Baixar para Mac</a>
     </section>
-    <section class="pricing" id="licence"><h2>Licenças</h2><p class="caption">Entre na loja por e-mail para escolher uma licença.</p><div class="price-grid">
+    <section class="pricing" id="licence"><h2>Licenças</h2><p class="caption">Entre na loja por e-mail para escolher uma licença.</p>
+      <p class="caption">Os pagamentos no site são cobrados em coroas tchecas (CZK). As conversões são estimativas. Na Mac App Store, a moeda depende do país ou da região da sua Conta Apple.</p>
+      <div class="currency-picker" data-currency-picker data-default="BRL" hidden><label for="price-currency">Moeda de exibição</label><select id="price-currency"><option value="CZK">CZK</option><option value="EUR">EUR</option><option value="USD">USD</option><option value="GBP">GBP</option><option value="PLN">PLN</option><option value="BRL">BRL</option><option value="JPY">JPY</option><option value="CNY">CNY</option><option value="HKD">HKD</option></select><p class="caption" role="status"><span data-rate-date hidden>Taxa de referência do BCE de <time></time></span><span data-rate-error hidden>A conversão está temporariamente indisponível.</span></p></div>
+      <div class="price-grid">
       <section class="box ">
-        <h3>Mensal</h3><div class="price">CZK 129</div><p>por mês</p>
+        <h3>Mensal</h3><div class="price">CZK 129</div><p class="price-estimate" data-price-czk="129" hidden></p><p>por mês</p>
         <p class="note">Renovação automática</p>
         <a class="button" href="https://shop.photosfinder.eu/pt-BR/photosfinder/account">Comprar uma licença</a>
       </section><section class="box yearly">
-        <h3>Anual</h3><div class="price">CZK 790</div><p>por ano</p>
+        <h3>Anual</h3><div class="price">CZK 790</div><p class="price-estimate" data-price-czk="790" hidden></p><p>por ano</p>
         <p class="note">49% a menos que 12 pagamentos mensais</p>
         <a class="button" href="https://shop.photosfinder.eu/pt-BR/photosfinder/account">Comprar uma licença</a>
       </section><section class="box ">
-        <h3>Vitalícia</h3><div class="price">CZK 1.490</div><p>pagamento único</p>
+        <h3>Vitalícia</h3><div class="price">CZK 1.490</div><p class="price-estimate" data-price-czk="1490" hidden></p><p>pagamento único</p>
         <p class="note">Acesso aos recursos adquiridos</p>
         <a class="button" href="https://shop.photosfinder.eu/pt-BR/photosfinder/account">Comprar uma licença</a>
       </section></div><p class="caption">Novos clientes elegíveis podem testar a assinatura por 14 dias. A tela de pagamento confirma a data da primeira cobrança. Todas as licenças incluem integração com o Finder, filtros, avaliações, favoritos, Finder Manager, exportação de originais e atualizações contínuas com novas melhorias.</p>
@@ -91,5 +94,6 @@
     <div><p>© 2026 KeyONE Studio</p><p>Petr Petřík · IČO 67771734<br>Ondříčkova 2395/26, Vinohrady, 130 00 Praha 3</p></div>
     <nav aria-label="Informações legais"><a href="/pt-BR/photosfinder/privacy">Privacidade</a><a href="/pt-BR/photosfinder/terms">Termos de compra e licença</a></nav>
   </footer>
+<script src="/photosfinder/prices.js" defer></script>
 </body>
 </html>

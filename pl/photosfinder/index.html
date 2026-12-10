@@ -6,7 +6,7 @@
   <meta name="description" content="Przeglądaj albumy ze Zdjęć w Finderze, filtruj bibliotekę i eksportuj oryginały na Macu.">
   <title>PhotosFinder · KeyONE Studio</title>
   <link rel="icon" href="/photosfinder/photosfinder.png">
-  <link rel="stylesheet" href="/photosfinder/web.css?v=6">
+  <link rel="stylesheet" href="/photosfinder/web.css?v=7">
   <link rel="canonical" href="https://photosfinder.eu/pl/photosfinder">
   <meta property="og:type" content="website">
   <meta property="og:title" content="PhotosFinder · KeyONE Studio">
@@ -72,17 +72,20 @@
       <div><h2 id="installation-title">Zainstaluj na Macu</h2><p>Rozpakuj plik ZIP, przenieś PhotosFinder do folderu Aplikacje i uruchom go. W aplikacji kliknij Połącz z Finderem i zezwól na dostęp do Zdjęć.</p></div>
       <a class="button" href="https://shop.photosfinder.eu/stahnout/PhotosFinder.zip">Pobierz na Maca</a>
     </section>
-    <section class="pricing" id="licence"><h2>Licencje</h2><p class="caption">Aby wybrać licencję, zaloguj się w sklepie za pomocą adresu e-mail.</p><div class="price-grid">
+    <section class="pricing" id="licence"><h2>Licencje</h2><p class="caption">Aby wybrać licencję, zaloguj się w sklepie za pomocą adresu e-mail.</p>
+      <p class="caption">Płatności na stronie są rozliczane w koronach czeskich (CZK). Przeliczenia są orientacyjne. W Mac App Store waluta zależy od kraju lub regionu konta Apple.</p>
+      <div class="currency-picker" data-currency-picker data-default="PLN" hidden><label for="price-currency">Waluta wyświetlania</label><select id="price-currency"><option value="CZK">CZK</option><option value="EUR">EUR</option><option value="USD">USD</option><option value="GBP">GBP</option><option value="PLN">PLN</option><option value="BRL">BRL</option><option value="JPY">JPY</option><option value="CNY">CNY</option><option value="HKD">HKD</option></select><p class="caption" role="status"><span data-rate-date hidden>Kurs referencyjny EBC z <time></time></span><span data-rate-error hidden>Przeliczanie walut jest chwilowo niedostępne.</span></p></div>
+      <div class="price-grid">
       <section class="box ">
-        <h3>Miesięczna</h3><div class="price">129 CZK</div><p>miesięcznie</p>
+        <h3>Miesięczna</h3><div class="price">129 CZK</div><p class="price-estimate" data-price-czk="129" hidden></p><p>miesięcznie</p>
         <p class="note">Automatyczne odnawianie</p>
         <a class="button" href="https://shop.photosfinder.eu/pl/photosfinder/account">Kup licencję</a>
       </section><section class="box yearly">
-        <h3>Roczna</h3><div class="price">790 CZK</div><p>rocznie</p>
+        <h3>Roczna</h3><div class="price">790 CZK</div><p class="price-estimate" data-price-czk="790" hidden></p><p>rocznie</p>
         <p class="note">O 49% taniej niż 12 płatności miesięcznych</p>
         <a class="button" href="https://shop.photosfinder.eu/pl/photosfinder/account">Kup licencję</a>
       </section><section class="box ">
-        <h3>Bezterminowa</h3><div class="price">1490 CZK</div><p>płatność jednorazowa</p>
+        <h3>Bezterminowa</h3><div class="price">1490 CZK</div><p class="price-estimate" data-price-czk="1490" hidden></p><p>płatność jednorazowa</p>
         <p class="note">Dostęp do zakupionych funkcji</p>
         <a class="button" href="https://shop.photosfinder.eu/pl/photosfinder/account">Kup licencję</a>
       </section></div><p class="caption">Nowi klienci spełniający warunki mogą wypróbować subskrypcję przez 14 dni. Data pierwszej płatności pojawi się przy zakupie. Każda licencja obejmuje integrację z Finderem, filtry, oceny, ulubione, Finder Manager, eksport oryginałów oraz regularne aktualizacje z kolejnymi ulepszeniami.</p>
@@ -91,5 +94,6 @@
     <div><p>© 2026 KeyONE Studio</p><p>Petr Petřík · IČO 67771734<br>Ondříčkova 2395/26, Vinohrady, 130 00 Praha 3</p></div>
     <nav aria-label="Informacje prawne"><a href="/pl/photosfinder/privacy">Prywatność</a><a href="/pl/photosfinder/terms">Warunki zakupu i licencji</a></nav>
   </footer>
+<script src="/photosfinder/prices.js" defer></script>
 </body>
 </html>

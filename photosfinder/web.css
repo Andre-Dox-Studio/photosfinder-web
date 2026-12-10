@@ -296,3 +296,22 @@ input:not([type=checkbox]) {
 @media (max-width: 360px) {
   .product-top .wordmark { gap: 6px; font-size: 1rem; }
 }
+
+.currency-picker {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 12px;
+  margin: 0 0 16px;
+}
+.currency-picker[hidden] { display: none; }
+.currency-picker select {
+  font: inherit;
+  color: var(--ink);
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 4px 8px;
+}
+.currency-picker .caption { margin: 0; }
+.price-estimate { margin: 2px 0 4px; color: var(--muted); font-weight: 650; }
