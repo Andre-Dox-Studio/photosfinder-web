@@ -315,3 +315,20 @@ input:not([type=checkbox]) {
 }
 .currency-picker .caption { margin: 0; }
 .price-estimate { margin: 2px 0 4px; color: var(--muted); font-weight: 650; }
+
+/* The header wraps on phones; keep the open menu inside the whole header. */
+@media (max-width: 760px) {
+  .top { position: relative; z-index: 20; }
+  .top .language { position: static; }
+  .top .language ul {
+    right: auto;
+    inset-inline-end: 0;
+    top: 100%;
+    width: min(16rem, 100%);
+    min-width: 0;
+    max-height: min(24rem, 55vh);
+    overflow: auto;
+    overscroll-behavior: contain;
+  }
+  .top .language a { min-height: 44px; display: flex; align-items: center; overflow-wrap: anywhere; }
+}
