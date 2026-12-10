@@ -83,6 +83,7 @@ nav a:hover { color: var(--blue); background: rgba(0, 92, 230, 0.09); }
   box-shadow: 0 24px 54px rgba(0, 74, 196, 0.22);
 }
 .hero-heading { grid-column: 1 / -1; }
+.hero-studio-mark { display: block; width: clamp(180px, 30cqi, 300px); max-width: 100%; height: auto; margin-bottom: 14px; }
 .hero h1 { font-size: clamp(2.35rem, 6vw, 4.4rem); line-height: 1.04; letter-spacing: -.045em; margin: 0; color: #ffffff; }
 html:lang(cs) .hero h1 { font-size: clamp(1rem, 7cqi, 4.4rem); }
 .hero-copy > :first-child { margin-top: 0; }
@@ -266,10 +267,8 @@ input:not([type=checkbox]) {
   .bottom nav { margin-left: 0; }
 }
 
-.product-top { display: grid; grid-template-columns: auto minmax(100px, 1fr) auto; gap: 16px; }
 .product-top > nav { justify-content: flex-end; gap: 8px; }
-.studio-mark-header, .studio-mark-footer { filter: brightness(0); }
-.studio-mark-header { display: block; width: min(100%, 260px); height: auto; justify-self: center; }
+.studio-mark-footer { filter: brightness(0); }
 .workflow, .updates, .installation { margin-block: 36px; }
 .workflow, .installation {
   padding: clamp(20px, 4vw, 32px);
@@ -289,12 +288,8 @@ input:not([type=checkbox]) {
 .installation .button { flex: none; }
 .pricing > h2 + .caption { margin-top: -.5rem; }
 
-@media (max-width: 880px) {
-  .product-top { grid-template-columns: auto minmax(0, 1fr); gap: 8px 12px; }
-  .product-top > nav { grid-column: 1 / -1; justify-content: flex-start; }
-  .studio-mark-header { max-width: 190px; justify-self: end; }
-}
 @media (max-width: 690px) {
+  .product-top > nav { flex-basis: 100%; justify-content: flex-start; }
   .updates-grid { grid-template-columns: 1fr; }
   .installation { flex-direction: column; align-items: flex-start; }
 }
