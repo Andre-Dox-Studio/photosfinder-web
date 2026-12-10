@@ -268,7 +268,7 @@ input:not([type=checkbox]) {
 }
 
 .product-top > nav { justify-content: flex-end; gap: 8px; }
-.studio-mark-footer { filter: grayscale(1); }
+.studio-mark-footer { filter: brightness(0); }
 .workflow, .updates, .installation { margin-block: 36px; }
 .workflow, .installation {
   padding: clamp(20px, 4vw, 32px);
