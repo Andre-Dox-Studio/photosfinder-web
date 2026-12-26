@@ -84,6 +84,7 @@ nav a:hover { color: var(--blue); background: rgba(0, 92, 230, 0.09); }
 }
 .hero-heading { grid-column: 1 / -1; }
 .hero-studio-mark { display: block; width: clamp(180px, 30cqi, 300px); max-width: 100%; height: auto; margin-bottom: 14px; }
+.hero-studio-mark, .bottom img[src$="/keyone-approved-blue-wordmark-480.png"] { background: #fff; border-radius: 6px; }
 .hero h1 { font-size: clamp(2.35rem, 6vw, 4.4rem); line-height: 1.04; letter-spacing: -.045em; margin: 0; color: #ffffff; }
 html:lang(cs) .hero h1 { font-size: clamp(1rem, 7cqi, 4.4rem); }
 .hero-copy > :first-child { margin-top: 0; }
@@ -268,7 +269,7 @@ input:not([type=checkbox]) {
 }
 
 .product-top > nav { justify-content: flex-end; gap: 8px; }
-.studio-mark-footer { filter: brightness(0); }
+/* Keep the approved blue/white studio wordmark unchanged on every footer. */
 .workflow, .capabilities, .updates, .installation { margin-block: 36px; }
 .capabilities-head { margin-bottom: 18px; }
 .capabilities-head h2 {
